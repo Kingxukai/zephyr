@@ -1,0 +1,9 @@
+/*
+ * SPDX-FileCopyrightText: Copyright The Zephyr Project Contributors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+&uart0 {
+	/* QEMU-ONLY: input clock of the emulated 16550 UART. */
+	clock-frequency = <1843200>;
+};
